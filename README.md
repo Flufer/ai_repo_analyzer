@@ -18,6 +18,16 @@
 
 ---
 
+## 🖼️ Скриншоты
+
+### Экран ввода
+![Input](screenshots/input.png)
+
+### Сгенерированный отчёт
+![Report](screenshots/report.png)
+
+---
+
 ## 🛠️ Технологии
 
 - Python
