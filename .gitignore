@@ -54,10 +54,8 @@ ipython_config.py
 __pypackages__/
 
 # Environments
-.env
 .envrc
 .venv
-env/
 venv/
 ENV/
 env.bak/
